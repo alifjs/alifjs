@@ -24,10 +24,6 @@ I'm the lead engineer of **[FlowTech](https://flowtech.aligroupbd.net/)**, the E
 |---|---|---|
 | [Super-Teacher-BE](https://github.com/alifjs/Super-Teacher-BE) | Back end of an online classroom platform: classrooms, assignments, exams, materials, real-time chat and notifications | NestJS, PostgreSQL, MikroORM, Socket.IO, S3, Docker, GitHub Actions |
 | [Super-Teacher-FE](https://github.com/alifjs/Super-Teacher-FE) | Front end of the same platform | Next.js, TypeScript, Redux Toolkit (RTK Query), Tailwind, shadcn/ui, Zod |
-| [Chess-AI](https://github.com/alifjs/Chess-AI) | Play real-time chess against an AI | TypeScript |
-| [AI-Recipe-Assistant](https://github.com/alifjs/AI-Recipe-Assistant) | Generates meal plans and recipes with an LLM | Next.js, TypeScript |
-| [Travel-Planner](https://github.com/alifjs/Travel-Planner) | AI-assisted trip planning | Next.js, TypeScript |
-| [Final-Project-Mobile-App](https://github.com/alifjs/Final-Project-Mobile-App) | University mobile app project | Flutter / Dart |
 
 #### 🔬 Research
 
