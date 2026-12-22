@@ -1,7 +1,6 @@
 ### Hi, I'm Alif 👋
 
-Software engineer and M.Sc. student in **IT for Smart & Sustainable Mobility** at INSA Hauts-de-France (Valenciennes, France).
-I build production software end to end and do deep-learning research (first-author IEEE paper on X-ray segmentation).
+M.Sc. student at INSA Hauts-de-France 
 
 🔭 **Looking for:** an internship from **March 2027**, in industry or research. Open to software engineering, AI / machine learning, data, computer vision and other computer science roles.
 📫 **Reach me:** syedalifulalam21@gmail.com
