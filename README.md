@@ -1,6 +1,7 @@
 ### Hi, I'm Alif 👋
 
-M.Sc. student studying IT for Smart and Sustainable Mobility at INSA Hauts-de-France 
+Software engineer and M.Sc. student in **IT for Smart & Sustainable Mobility** at INSA Hauts-de-France (Valenciennes, France).
+I build production software end to end and do deep-learning research (first-author IEEE paper on X-ray segmentation).
 
 🔭 **Looking for:** an internship from **March 2027**, in industry or research. Open to software engineering, AI / machine learning, data, computer vision and other computer science roles.
 📫 **Reach me:** syedalifulalam21@gmail.com
@@ -11,10 +12,18 @@ M.Sc. student studying IT for Smart and Sustainable Mobility at INSA Hauts-de-Fr
 
 I'm the lead engineer of **[FlowTech](https://flowtech.aligroupbd.net/)**, the ERP a packaging manufacturer in Bangladesh runs on every day. It's private company code, so the source isn't public. **[Read the case study →](https://github.com/alifjs/flowtech-erp-case-study)**
 
+**AI and LLM agents**
+
+- **Order-entry agent:** reads customer order emails (Excel, PDF, free text), matches them to the customer's catalogue and drafts orders in the ERP for a person to approve.
+- **MCP server with 100+ tools:** lets assistants such as Claude work with live orders, production, stock and accounting, with OAuth and per-user access.
+- **Multi-agent "AI Office":** built AI employees with their own roles, tools and memory, voice input, and human approval before any change.
+- **In-app chat assistant:** built a chat page that answers questions about company data, reads attached files and creates PDF and Excel reports.
+
+**Full-stack engineering**
+
 - **Web app + REST API:** React, Node.js / Express, MySQL. Covers orders, production tracking, paper-roll inventory, sales, purchases, delivery challans, petty cash and accounts.
 - **Mobile app for the factory floor:** React Native / Expo, with QR and NFC scanning of paper rolls, camera uploads and push notifications.
 - **Client portal:** customers track their own orders.
-- **AI order agent:** reads customer order emails (Excel, PDF, free text) and drafts orders in the ERP for a human to approve. Built with LLM APIs and an MCP tool server.
 - **Integrations:** Tally accounting (XML import), PDF generation for invoices and work orders (Puppeteer), real-time updates over Socket.IO, and 2FA.
 
 #### ⭐ Featured projects
@@ -34,6 +43,7 @@ Research interests: machine learning, computer vision, self-supervised learning,
 
 #### 🛠️ Tech
 
+**AI / LLM:** LLM agents · tool calling · MCP · multi-agent systems · Claude & Gemini APIs · LangChain
 **ML:** PyTorch · TensorFlow / Keras · scikit-learn · OpenCV · YOLO · ONNX
 **Back end:** Node.js · NestJS · Express · MySQL · PostgreSQL · Docker
 **Front end & mobile:** React · Next.js · TypeScript · React Native / Expo · Flutter
