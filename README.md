@@ -1,9 +1,9 @@
 ### Hi, I'm Alif 👋
 
-Software engineer and M.Sc. student in **IT for Smart & Sustainable Mobility** at Université Polytechnique Hauts-de-France / INSA Hauts-de-France (Valenciennes, France).
-I build production software end to end, and I do deep-learning research on the side (first-author IEEE paper on X-ray segmentation).
+Software engineer and M.Sc. student in **IT for Smart & Sustainable Mobility** at INSA Hauts-de-France (Valenciennes, France).
+I build production software end to end and do deep-learning research (first-author IEEE paper on X-ray segmentation).
 
-🔭 **Looking for:** a 6-month end-of-studies internship from **March 2027** in ML, autonomous driving, smart mobility or software engineering.
+🔭 **Looking for:** an internship from **March 2027**, in industry or research. Open to software engineering, AI / machine learning, data, computer vision and other computer science roles.
 📫 **Reach me:** syedalifulalam21@gmail.com
 
 ---
@@ -31,7 +31,7 @@ I'm the lead engineer of **[FlowTech](https://flowtech.aligroupbd.net/)**, the E
 - **T-way Combinatorial Test Suite Generation with Cat Swarm Optimization.** First author, ICERIE 2025.
 - **Calorie Intake and Burned Estimation using a Heartbeat Sensor.** Co-author, ICRPSET 2024.
 
-Research interests: world models, self-supervised learning (JEPA), computer vision, autonomous driving.
+Research interests: machine learning, computer vision, self-supervised learning, LLM agents and autonomous systems.
 
 #### 🛠️ Tech
 
