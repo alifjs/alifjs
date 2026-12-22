@@ -1,6 +1,6 @@
 ### Hi, I'm Alif 👋
 
-M.Sc. student at INSA Hauts-de-France 
+M.Sc. student studying IT for Smart and Sustainable Mobility at INSA Hauts-de-France 
 
 🔭 **Looking for:** an internship from **March 2027**, in industry or research. Open to software engineering, AI / machine learning, data, computer vision and other computer science roles.
 📫 **Reach me:** syedalifulalam21@gmail.com
